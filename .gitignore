@@ -1,0 +1,7 @@
+torch-env/
+logs/
+__pycache__/
+**/__pycache__/
+*.pyc
+.env
+data/
